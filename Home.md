@@ -151,3 +151,6 @@ This is a rudimentary example flow
         <bean-import resource="DuoAuthAPI-beans.xml" />
     
     </flow>
+
+## 6) Java keystore
+If you are not using the default Java keystore for rootCA certificates, you'll need to verify that the rootCA for the DuoAPI url's is included in your keystore. (thanks to Keith W.)
