@@ -5,6 +5,8 @@ The credentials extractor can pull the Duo factor/device/passcode from the the H
 
 The validator calls both the /preauth and /auth Duo AuthAPI endpoints. If successful, it will add an instance of `edu.umd.idm.shibboleth.idp.authn.context.DuoResponseContext` to the authentication context containing the details.  See the [Duo documentation](https://duo.com/docs/authapi) for further information on the AuthAPI.
 
+If you are using a proxy, please see Keith Wessel's note on [timeouts](https://github.com/JohnPfeifer/duo-non-browser/wiki/Proxy-Timeout).
+
 There are a number of configuration files that you will need to update/create.
 
 ## 1) conf/authn/duo.properties
