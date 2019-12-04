@@ -1,4 +1,9 @@
 # Welcome to the duo-non-browser wiki!
+
+>This functionality is now built into 3.4+.
+>Please use that.
+>https://wiki.shibboleth.net/confluence/display/IDP30/DuoAuthnConfiguration#DuoAuthnConfiguration-AuthAPIandNon-Browser/ECPUse
+
 As with all things Shibboleth, it is not simple but is rather flexible.  As with the Duo web authentication flow, it is presumed that you have done the first factor authentication and canonicalized the user name.
 
 The credentials extractor can pull the Duo factor/device/passcode from the the HTTP headers or HTTP parameters.  By default, the headers take precedence over the parameters; if nothing is found the defualt behavior is to use "auto" factor and "auto" device (see section 5 below for details on all of the settings). If successful, it will add an instance of `edu.umd.idm.shibboleth.idp.authn.context.DuoAuthenticationContext` to the authentication context.
